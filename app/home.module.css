@@ -274,6 +274,17 @@
   transform: translate(1px, -1px);
 }
 
+/* Sits under Work / How can I help, where someone looks for a way to hire. */
+.book {
+  margin-top: 28px;
+  line-height: 1.35;
+  text-align: center;
+}
+
+.book span {
+  text-wrap: balance;
+}
+
 .channels {
   display: flex;
   flex-wrap: wrap;

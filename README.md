@@ -14,7 +14,9 @@ npm run dev
 
 The footer links to the supplied X and LinkedIn profiles. Override LinkedIn with `NEXT_PUBLIC_LINKEDIN_URL` if needed. Rebuild after changing the value.
 
-The homepage's primary CTA, “Get actionable AI Search advice”, links to the AI Search Memo newsletter at `https://aisearchmemo.substack.com/`, where readers can read posts and subscribe. Homepage links carry UTM tags (`utm_content=cta_button` or `channels`); `llms.txt` uses the clean URL. Edit `site.substackUrl`, `site.substackCtaLink` and `site.substackChannelLink` in `lib/content.ts` to change publications.
+The homepage's primary CTA, “Get actionable AI Search advice”, links to the AI Search Memo newsletter at `https://aisearchmemo.substack.com/`, where readers can read posts and subscribe. Homepage newsletter and PIXELUP links carry UTM tags (`utm_content=cta_button` or `channels`); `llms.txt` uses the clean URL. Edit `site.substackUrl`, `site.substackCtaLink` and `site.substackChannelLink` in `lib/content.ts` to change publications.
+
+Under “How can I help?”, “Book an AI Search & SEO consultation” links to `site.consultationUrl` (`https://cal.com/arjun-sharma/ai-search-seo-consultation`) and opens in a new tab. The label and surrounding copy do not include a price.
 
 ## Checks
 
@@ -52,4 +54,4 @@ Deploy on a Next.js-compatible host. Connect www.arjunsharma.co as the canonical
 
 No production deployment or external publishing is performed by local builds.
 
-The removed services page's components and copy remain in the repository for future use. They are not exposed by a route. The homepage newsletter CTA is in `components/newsletter-cta.tsx`. Font source and license notes are in `app/fonts/README.md`.
+The removed services page's components and copy remain in the repository for future use. They are not exposed by a route. The homepage newsletter CTA is in `components/newsletter-cta.tsx`. The consultation booking CTA is in `components/consultation-cta.tsx`. Font source and license notes are in `app/fonts/README.md`.
