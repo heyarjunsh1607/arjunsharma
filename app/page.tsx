@@ -1,4 +1,5 @@
 import type { Metadata, Viewport } from "next";
+import { ConsultationCta } from "@/components/consultation-cta";
 import { CopyEmail } from "@/components/copy-email";
 import { MarkGlyph } from "@/components/mark";
 import { NewsletterCta } from "@/components/newsletter-cta";
@@ -74,36 +75,39 @@ export default function Home() {
           <QueryBar queries={homepage.queries} />
         </div>
 
-        <section className={`${styles.section} ${styles.columns}`}>
-          <div>
-            <h2 className={styles.label}>
-              <ScrambleText text="Work" />
-            </h2>
-            <ul className={styles.list}>
-              <li>
-                <a href={site.pixelupLink} target="_blank" rel="noopener noreferrer">
-                  <span>PIXELUP LABS</span>
-                  <PixelArrow />
-                </a>
-              </li>
-              <li>
-                <a href={`mailto:${site.email}`}>
-                  <span>{site.email}</span>
-                  <PixelArrow />
-                </a>
-              </li>
-            </ul>
+        <section className={styles.section}>
+          <div className={styles.columns}>
+            <div>
+              <h2 className={styles.label}>
+                <ScrambleText text="Work" />
+              </h2>
+              <ul className={styles.list}>
+                <li>
+                  <a href={site.pixelupLink} target="_blank" rel="noopener noreferrer">
+                    <span>PIXELUP LABS</span>
+                    <PixelArrow />
+                  </a>
+                </li>
+                <li>
+                  <a href={`mailto:${site.email}`}>
+                    <span>{site.email}</span>
+                    <PixelArrow />
+                  </a>
+                </li>
+              </ul>
+            </div>
+            <div>
+              <h2 className={styles.label}>
+                <ScrambleText text="How can I help?" />
+              </h2>
+              <ul className={styles.list}>
+                {homepage.help.map((item) => (
+                  <li key={item}>{item}</li>
+                ))}
+              </ul>
+            </div>
           </div>
-          <div>
-            <h2 className={styles.label}>
-              <ScrambleText text="How can I help?" />
-            </h2>
-            <ul className={styles.list}>
-              {homepage.help.map((item) => (
-                <li key={item}>{item}</li>
-              ))}
-            </ul>
-          </div>
+          <ConsultationCta />
         </section>
 
         <section className={styles.section}>

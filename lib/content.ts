@@ -24,6 +24,8 @@ export const site = {
   substackChannelLink:
     "https://aisearchmemo.substack.com/?utm_source=arjunsharma.co&utm_medium=referral&utm_campaign=personal_site&utm_content=channels",
   email: "hey@arjunsharma.co",
+  // Homepage booking button for the Cal.com AI Search & SEO consultation.
+  consultationUrl: "https://cal.com/arjun-sharma/ai-search-seo-consultation",
 };
 
 export const homepage = {
